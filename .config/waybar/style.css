@@ -1,0 +1,186 @@
+/* ~/.config/waybar/style.css */
+@import "/home/Helleth/.cache/wal/colors-waybar.css";
+
+* {
+/*  font-family: "Hack Nerd Font", "FontAwesome"; */
+    font-family: "Sarasa Term CL Nerd Font", "FontAwesome";
+    font-size: 11px;
+    font-size: 11px;
+    font-weight: bold;
+    min-height: 0;
+    transition: all 0.3s ease;
+}
+
+window#waybar {
+    background: @background;
+    color: @foreground;
+    border-bottom: 2px solid @color2;
+}
+
+/* 🎯 WORKSPACES - Color primario */
+#workspaces button {
+    padding: 0 8px;
+    background: transparent;
+    color: @color15;
+    border: none;
+}
+
+#workspaces button.active {
+    background: @color4;
+    color: @background;
+    border-top: 2px solid @color4;
+}
+
+#workspaces button.urgent {
+    background: @color1;
+    color: @background;
+}
+
+/* 🛡️ SEGURIDAD - Color confianza */
+#custom-security-status {
+    color: @color6;
+    background: rgba(77, 196, 255, 0.1);
+    padding: 0 12px;
+    border-top: 2px solid @color6;
+}
+
+/* 🌐 RED - Color conexión */
+#network {
+    color: @color12;
+    background: rgba(66, 133, 244, 0.1);
+    padding: 0 8px;
+}
+
+#network.disconnected {
+    color: @color1;
+    background: rgba(244, 67, 54, 0.1);
+}
+
+/* 🔢 CONEXIONES RED - Color datos */
+#custom-network-connections {
+    color: @color13;
+    background: rgba(156, 39, 176, 0.1);
+    padding: 0 8px;
+}
+
+/* 🖥️ CPU - Color procesamiento */
+#cpu {
+    color: @color10;
+    background: rgba(76, 175, 80, 0.1);
+    padding: 0 8px;
+}
+
+#cpu:hover {
+    color: @color2;
+    background: rgba(76, 175, 80, 0.2);
+}
+
+/* 💾 MEMORIA - Color almacenamiento */
+#memory {
+    color: @color11;
+    background: rgba(255, 152, 0, 0.1);
+    padding: 0 8px;
+}
+
+#memory.warning {
+    color: @color3;
+    background: rgba(255, 152, 0, 0.2);
+}
+
+#memory.critical {
+    color: @color1;
+    background: rgba(244, 67, 54, 0.2);
+}
+
+/* 💿 DISCO - Color almacenamiento persistente */
+#disk {
+    color: @color5;
+    background: rgba(233, 30, 99, 0.1);
+    padding: 0 8px;
+}
+
+#disk.warning {
+    color: @color3;
+    background: rgba(233, 30, 99, 0.2);
+}
+
+/* 🌡️ TEMPERATURA - Color calor */
+#temperature {
+    color: @color9;
+    background: rgba(255, 87, 34, 0.1);
+    padding: 0 8px;
+}
+
+#temperature.critical {
+    color: @color1;
+    background: rgba(244, 67, 54, 0.2);
+    animation: blink 1s steps(1) infinite;
+}
+
+/* 🔋 BATERÍA - Color energía */
+#battery {
+    color: @color14;
+    background: rgba(0, 188, 212, 0.1);
+    padding: 0 8px;
+}
+
+#battery.warning {
+    color: @color3;
+    background: rgba(255, 152, 0, 0.2);
+}
+
+#battery.critical {
+    color: @color1;
+    background: rgba(244, 67, 54, 0.2);
+    animation: blink 1s steps(1) infinite;
+}
+
+/* 🔊 AUDIO - Color sonido */
+#pulseaudio {
+    color: @color13;
+    background: rgba(156, 39, 176, 0.1);
+    padding: 0 8px;
+}
+
+#pulseaudio.muted {
+    color: @color8;
+    background: rgba(96, 125, 139, 0.1);
+}
+
+/* 🎵 MÚSICA - Color entretenimiento */
+#mpd, #custom-mpd-info {
+    color: @color7;
+    background: rgba(103, 58, 183, 0.1);
+    padding: 0 8px;
+}
+
+#mpd.paused {
+    color: @color8;
+}
+
+/* ⏰ RELOJ - Color tiempo */
+#clock {
+    color: @foreground;
+    background: @color1;
+    padding: 0 12px;
+    font-weight: bold;
+}
+
+/* 📌 TRAY - Color fondo aplicaciones */
+#tray {
+    background: rgba(66, 66, 66, 0.1);
+    padding: 0 8px;
+}
+
+/* 🎭 ANIMACIONES */
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.7; }
+    100% { opacity: 1; }
+}

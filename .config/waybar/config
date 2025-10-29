@@ -1,0 +1,125 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 28,
+    "enable-spatial": false,
+    "spacing": 2,
+    "margin-top": 0,
+    "margin-bottom": 0,
+    "margin-left": 0,
+    "margin-right": 0,
+    
+    "modules-left": ["hyprland/workspaces", "mpd"],
+    "modules-center": ["custom/security-status"],
+    "modules-right": ["network", "cpu", "memory", "disk", "temperature", "battery", "pulseaudio", "clock", "tray"],
+
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "1": "",
+            "2": "",
+            "3": "",
+            "4": "",
+            "5": "",
+            "6": "",
+            "7": "",
+            "active": "",
+            "default": "",
+            "urgent": ""
+        },
+        "on-scroll-up": "hyprctl dispatch workspace e+1",
+        "on-scroll-down": "hyprctl dispatch workspace e-1"
+    },
+
+    "mpd": {
+    	"format": "{title} - {artist} | {stateIcon}",
+    	"format-disconnected": "🎵 MPD Desconectado",
+    	"format-stopped": "🎵 Parado",
+    	"format-paused": "⏸️ {title}",
+    	"state-icons": {
+        	"playing": "▶️",
+        	"paused": "⏸️",
+    		},
+	"on-click": "kitty -e ncmpcpp",
+	"on-click-right": "mpc toggle",
+    	"tooltip-format": "Álbum: {album}",
+    	"interval": 5
+},
+    "custom/security-status": {
+        "exec": "echo '🛡️ OPERATIONAL'",
+        "interval": 30,
+        "format": "{}",
+        "on-click": ""
+    },
+
+    "network": {
+        "interval": 2,
+        "format-wifi": " {signalStrength}%",
+        "format-ethernet": " CONNECTED",
+        "format-disconnected": " OFFLINE",
+        "tooltip-format": " {ifname}\nIP: {ipaddr}",
+        "on-click": ""
+    },
+
+    "cpu": {
+        "interval": 3,
+        "format": " {usage:02}%",
+        "tooltip": false,
+        "max-length": 8
+    },
+
+    "memory": {
+        "interval": 3,
+        "format": " {percentage:02}%",
+        "tooltip-format": "RAM: {used:0.1f}G/{total:0.1f}G",
+        "max-length": 8
+    },
+
+    "disk": {
+        "interval": 30,
+        "format": " {percentage_used:02}%",
+        "path": "/",
+        "tooltip-format": "Root: {used}/{total}",
+        "max-length": 8
+    },
+
+    "temperature": {
+        "interval": 5,
+        "thermal-zone": 0,
+        "format": " {temperatureC}°C",
+        "critical-threshold": 75,
+        "format-critical": " {temperatureC}°C"
+    },
+
+    "battery": {
+        "interval": 10,
+        "states": {
+            "warning": 25,
+            "critical": 15
+        },
+        "format": "{capacity}% {icon}",
+        "format-icons": ["▕", "▂", "▃", "▄", "▅", "▆", "▇", "█"],
+        "format-charging": " {capacity}%",
+        "format-plugged": " {capacity}%",
+        "swap-icons": false
+    },
+
+    "pulseaudio": {
+        "format": "{volume}% {icon}",
+        "format-muted": "",
+        "format-icons": ["", "", ""],
+        "on-click": "pamixer -t",
+        "scroll-step": 5
+    },
+
+    "clock": {
+        "interval": 1,
+        "format": " {:%H:%M}",
+        "tooltip-format": "Fecha: {:%Y-%m-%d}",
+        "on-click": ""
+    },
+
+    "tray": {
+        "spacing": 8
+    }
+}
