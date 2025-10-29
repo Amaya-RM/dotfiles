@@ -2,9 +2,7 @@
 @import "/home/Helleth/.cache/wal/colors-waybar.css";
 
 * {
-/*  font-family: "Hack Nerd Font", "FontAwesome"; */
     font-family: "Sarasa Term CL Nerd Font", "FontAwesome";
-    font-size: 11px;
     font-size: 11px;
     font-weight: bold;
     min-height: 0;
@@ -17,7 +15,7 @@ window#waybar {
     border-bottom: 2px solid @color2;
 }
 
-/* 🎯 WORKSPACES - Color primario */
+/* WORKSPACES - Color primario */
 #workspaces button {
     padding: 0 8px;
     background: transparent;
@@ -36,7 +34,7 @@ window#waybar {
     color: @background;
 }
 
-/* 🛡️ SEGURIDAD - Color confianza */
+/* SEGURIDAD - Color confianza */
 #custom-security-status {
     color: @color6;
     background: rgba(77, 196, 255, 0.1);
@@ -44,7 +42,7 @@ window#waybar {
     border-top: 2px solid @color6;
 }
 
-/* 🌐 RED - Color conexión */
+/* RED - Color conexión */
 #network {
     color: @color12;
     background: rgba(66, 133, 244, 0.1);
@@ -56,14 +54,14 @@ window#waybar {
     background: rgba(244, 67, 54, 0.1);
 }
 
-/* 🔢 CONEXIONES RED - Color datos */
+/* CONEXIONES RED - Color datos */
 #custom-network-connections {
     color: @color13;
     background: rgba(156, 39, 176, 0.1);
     padding: 0 8px;
 }
 
-/* 🖥️ CPU - Color procesamiento */
+/* CPU - Color procesamiento */
 #cpu {
     color: @color10;
     background: rgba(76, 175, 80, 0.1);
@@ -75,7 +73,7 @@ window#waybar {
     background: rgba(76, 175, 80, 0.2);
 }
 
-/* 💾 MEMORIA - Color almacenamiento */
+/* MEMORIA - Color almacenamiento */
 #memory {
     color: @color11;
     background: rgba(255, 152, 0, 0.1);
@@ -92,7 +90,7 @@ window#waybar {
     background: rgba(244, 67, 54, 0.2);
 }
 
-/* 💿 DISCO - Color almacenamiento persistente */
+/* DISCO - Color almacenamiento persistente */
 #disk {
     color: @color5;
     background: rgba(233, 30, 99, 0.1);
@@ -104,7 +102,7 @@ window#waybar {
     background: rgba(233, 30, 99, 0.2);
 }
 
-/* 🌡️ TEMPERATURA - Color calor */
+/* TEMPERATURA - Color calor */
 #temperature {
     color: @color9;
     background: rgba(255, 87, 34, 0.1);
@@ -117,7 +115,7 @@ window#waybar {
     animation: blink 1s steps(1) infinite;
 }
 
-/* 🔋 BATERÍA - Color energía */
+/* BATERIA - Color energía */
 #battery {
     color: @color14;
     background: rgba(0, 188, 212, 0.1);
@@ -135,7 +133,7 @@ window#waybar {
     animation: blink 1s steps(1) infinite;
 }
 
-/* 🔊 AUDIO - Color sonido */
+/* AUDIO - Color sonido */
 #pulseaudio {
     color: @color13;
     background: rgba(156, 39, 176, 0.1);
@@ -147,7 +145,7 @@ window#waybar {
     background: rgba(96, 125, 139, 0.1);
 }
 
-/* 🎵 MÚSICA - Color entretenimiento */
+/* MUSICA - Color entretenimiento */
 #mpd, #custom-mpd-info {
     color: @color7;
     background: rgba(103, 58, 183, 0.1);
@@ -158,7 +156,7 @@ window#waybar {
     color: @color8;
 }
 
-/* ⏰ RELOJ - Color tiempo */
+/* RELOJ - Color tiempo */
 #clock {
     color: @foreground;
     background: @color1;
@@ -166,13 +164,13 @@ window#waybar {
     font-weight: bold;
 }
 
-/* 📌 TRAY - Color fondo aplicaciones */
+/* TRAY - Color fondo aplicaciones */
 #tray {
     background: rgba(66, 66, 66, 0.1);
     padding: 0 8px;
 }
 
-/* 🎭 ANIMACIONES */
+/* ANIMACIONES */
 @keyframes blink {
     0% { opacity: 1; }
     50% { opacity: 0.3; }
